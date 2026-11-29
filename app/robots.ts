@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/studio/", 
     },
-    sitemap: "https://renjanastudio.com/sitemap.xml",
+    sitemap: "https://www.renjanastudio.com/sitemap.xml",
   };
 }
