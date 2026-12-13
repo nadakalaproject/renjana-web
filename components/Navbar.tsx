@@ -27,8 +27,8 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "Audio", href: "/audio" },
     { name: "Visual", href: "/visual" },
+    { name: "Audio", href: "/audio" },
     { name: "Merchandise", href: "/merchandise" },
   ];
 

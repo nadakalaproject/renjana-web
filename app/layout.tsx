@@ -5,6 +5,7 @@ import "./globals.css";
 import SmoothScroll from "../components/SmoothScroll";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import FloatingContactBadge from "../components/FloatingContactBadge";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -80,6 +81,7 @@ export default function RootLayout({
             {children}
             <Footer />
           </SmoothScroll>
+          <FloatingContactBadge />
         </Suspense>
       </body>
     </html>
